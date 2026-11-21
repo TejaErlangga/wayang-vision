@@ -1,224 +1,244 @@
-
 {
   "Acintya": {
     "nama": "Acintya",
     "kelompok": "Konsep Ketuhanan",
     "asal_kisah": "Filosofi Hindu Bali",
-    "deskripsi": "Acintya merupakan konsep tentang Tuhan Yang Maha Esa yang tidak terjangkau sepenuhnya oleh pikiran dan indra manusia. Dalam seni dan tradisi Bali, Acintya juga dikenal sebagai representasi simbolis dari Ida Sang Hyang Widhi Wasa.",
+    "deskripsi": "Acintya berasal dari istilah Sanskerta yang bermakna 'yang tidak dapat dipikirkan' atau 'yang berada di luar jangkauan pemahaman'. Dalam pemikiran Hindu Bali, istilah ini digunakan untuk menggambarkan hakikat Tuhan Yang Maha Esa yang tidak dapat dibatasi oleh bentuk, ruang, maupun kemampuan indra manusia. Karena sifat ketuhanan dipahami melampaui gambaran manusia, Acintya kerap dihadirkan melalui simbol, relief, dan arca sebagai sarana pendekatan spiritual, bukan sebagai gambaran yang sepenuhnya mewakili Tuhan. Dalam seni rupa dan tradisi pemujaan Bali, figur Acintya juga dapat ditampilkan dalam ikonografi yang berkaitan dengan Siwa Nataraja. Dengan demikian, Acintya mengingatkan bahwa simbol keagamaan membantu manusia merenungkan sesuatu yang pada hakikatnya tidak terjangkau sepenuhnya oleh pikiran.",
     "karakteristik": [
-      "Melambangkan realitas ketuhanan yang tidak terbayangkan",
-      "Berkaitan dengan konsep Nirguna Brahman",
-      "Memiliki makna filosofis dan spiritual"
+      "Melambangkan hakikat Tuhan yang tidak terjangkau sepenuhnya oleh pikiran dan indra",
+      "Berhubungan dengan gagasan ketuhanan yang melampaui bentuk dan batas material",
+      "Diungkapkan melalui simbol, relief, dan representasi seni keagamaan",
+      "Memiliki kedudukan penting dalam pemahaman spiritual Hindu Bali",
+      "Sering dikaitkan dengan simbolisme Siwa Nataraja dalam seni keagamaan"
     ],
-    "peran": "Melambangkan keberadaan Tuhan Yang Maha Esa dalam pemahaman spiritual Hindu.",
-    "sumber": "Kementerian Agama RI - Ista Dewata dalam Siwa Tattwa"
+    "peran": "Menjadi konsep dan simbol untuk merenungkan Ida Sang Hyang Widhi Wasa sebagai realitas ketuhanan yang melampaui kemampuan manusia untuk menggambarkan atau memahaminya secara utuh.",
+    "sumber": "I Gusti Made Widya Sena, 'Meningkatkan Mutu Umat melalui Pemahaman yang Benar terhadap Simbol Acintya (Perspektif Siwa Siddhanta)', Jurnal Penjaminan Mutu (2016): https://garuda.kemdiktisaintek.go.id/documents/detail/2411264"
   },
   "Arjuna": {
     "nama": "Arjuna",
     "kelompok": "Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Arjuna merupakan putra ketiga Pandu dan Dewi Kunti. Ia dikenal sebagai kesatria Pandawa yang memiliki kemampuan luar biasa dalam memanah serta menjadi murid Rsi Drona.",
+    "deskripsi": "Arjuna adalah putra ketiga Raja Pandu dan Dewi Kunti, yang dalam silsilah Mahabharata dikaitkan dengan Dewa Indra. Ia merupakan salah satu dari lima Pandawa dan dikenal sebagai kesatria yang tekun berlatih, cermat, serta memiliki kemampuan luar biasa dalam bidang memanah. Arjuna belajar kepada Rsi Drona bersama para pangeran Hastinapura dan menjadi salah satu murid yang paling menonjol. Namun, keistimewaannya tidak hanya terletak pada kecakapan sebagai kesatria. Menjelang perang di Kurukshetra, Arjuna mengalami pergulatan batin ketika menyadari bahwa orang-orang yang akan dihadapinya adalah guru, kerabat, dan sahabatnya sendiri. Kebimbangan tersebut menjadi latar penting bagi wejangan Krishna dalam Bhagavad Gita tentang dharma, tanggung jawab, tindakan, dan kebijaksanaan.",
     "karakteristik": [
-      "Ahli dalam ilmu memanah",
-      "Tekun dan memiliki konsentrasi tinggi",
-      "Cerdas dan terampil",
-      "Memiliki sikap kesatria"
+      "Terampil dan tekun dalam bidang memanah",
+      "Memiliki konsentrasi, disiplin, dan kemauan belajar yang tinggi",
+      "Berani serta bertanggung jawab sebagai seorang kesatria",
+      "Mampu mempertimbangkan persoalan secara mendalam, meskipun pernah mengalami keraguan",
+      "Memiliki hubungan persahabatan dan kepercayaan yang kuat dengan Krishna"
     ],
-    "peran": "Salah satu tokoh utama Pandawa dalam kisah Mahabharata dan tokoh penting dalam peristiwa Bharatayudha.",
-    "sumber": "Kementerian Pendidikan dan Kebudayaan - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi salah satu tokoh utama Pandawa dalam Mahabharata. Arjuna berperan penting dalam Bharatayudha dan menjadi tokoh yang menerima ajaran Bhagavad Gita dari Krishna ketika menghadapi dilema moral menjelang perang.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian The Mahabharata: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; Oxford Centre for Hindu Studies, Bhagavad-gita: The Oxford Centre for Hindu Studies Guide: https://ochs-ced.s3.amazonaws.com/bhagavad-gita.pdf"
   },
   "Bhatara Siwa": {
     "nama": "Bhatara Siwa",
     "kelompok": "Dewata",
     "asal_kisah": "Tradisi Hindu Bali",
-    "deskripsi": "Bhatara Siwa merupakan salah satu manifestasi utama Ida Sang Hyang Widhi Wasa dalam ajaran Hindu. Dalam konsep Tri Murti, Siwa dikenal sebagai aspek pelebur yang berkaitan dengan proses perubahan dan pengembalian alam semesta.",
+    "deskripsi": "Bhatara Siwa merupakan salah satu aspek utama ketuhanan dalam tradisi Hindu dan mendapat tempat penting dalam corak Siwa Siddhanta yang berkembang di Bali. Dalam konsep Trimurti, Siwa dihubungkan dengan fungsi pralina, yaitu penguraian atau peleburan suatu tatanan alam semesta. Peleburan dalam pemahaman ini bukan semata-mata kehancuran, melainkan bagian dari siklus perubahan yang memungkinkan pembaruan dan berlangsungnya kembali kehidupan. Dalam berbagai ajaran dan tradisi, Siwa juga dipahami melalui banyak nama, wujud, serta manifestasi, sehingga penggambarannya dapat berbeda menurut konteks teologi dan seni. Hubungan Siwa dengan Acintya dan simbol Siwa Nataraja memperlihatkan bagaimana gagasan tentang kekuatan ketuhanan diterjemahkan ke dalam simbol-simbol spiritual dan artistik.",
     "karakteristik": [
-      "Termasuk dalam konsep Tri Murti",
-      "Berkaitan dengan fungsi pralina atau pelebur",
-      "Memiliki berbagai manifestasi dan atribut kedewataan"
+      "Termasuk dalam konsep Trimurti bersama Brahma dan Wisnu",
+      "Dihubungkan dengan fungsi pralina atau peleburan dalam siklus kosmis",
+      "Melambangkan perubahan, transformasi, dan pembaruan",
+      "Memiliki beragam nama, manifestasi, serta bentuk penggambaran",
+      "Memiliki kedudukan penting dalam tradisi Siwa Siddhanta di Bali"
     ],
-    "peran": "Melambangkan kekuatan pelebur dan transformasi dalam keseimbangan alam semesta.",
-    "sumber": "Kementerian Agama RI - Ista Dewata dalam Siwa Tattwa"
+    "peran": "Melambangkan aspek ketuhanan yang berhubungan dengan pralina dan perubahan kosmis. Dalam pemahaman Trimurti, fungsi tersebut menjadi bagian dari keseimbangan siklus penciptaan, pemeliharaan, dan peleburan alam semesta.",
+    "sumber": "Arvind Sharma, Classical Hindu Thought: An Introduction, bab 'The Hindu Trinity (Trimūrti)', Oxford Academic: https://academic.oup.com/book/12694/chapter/162719325; Indira Gandhi National Centre for the Arts, Hindu Iconography: https://ignca.gov.in/Asi_data/52987.pdf"
   },
   "Bima": {
     "nama": "Bima",
     "kelompok": "Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Bima merupakan putra kedua Pandu dan Dewi Kunti. Ia dikenal sebagai kesatria Pandawa yang memiliki kekuatan fisik luar biasa, keberanian, dan keteguhan dalam menghadapi berbagai tantangan.",
+    "deskripsi": "Bima, yang juga dikenal sebagai Bhimasena atau Werkudara dalam sejumlah tradisi pewayangan, merupakan putra kedua Pandu dan Dewi Kunti. Dalam silsilah Mahabharata, kelahirannya dikaitkan dengan Dewa Bayu atau Vayu, sehingga ia digambarkan memiliki tenaga dan kekuatan jasmani yang luar biasa. Di antara Pandawa, Bima dikenal berterus terang, berani, tegas, dan tidak mudah gentar ketika menghadapi ketidakadilan. Walaupun pembawaannya keras dan tindakannya sering digerakkan oleh keberanian, ia sangat menyayangi keluarga serta setia kepada saudara-saudaranya. Dalam pewayangan Bali, tokoh Bima juga menonjol melalui lakon Bhima Swarga, yang mengangkat perjalanan Bima dan nilai bakti kepada leluhur dalam konteks upacara Pitra Yadnya.",
     "karakteristik": [
-      "Memiliki kekuatan fisik yang besar",
-      "Berani dan teguh pendirian",
-      "Setia kepada keluarga",
-      "Dikenal sebagai pengguna senjata gada"
+      "Memiliki kekuatan jasmani dan keberanian yang menonjol",
+      "Tegas, terus terang, dan tidak menyukai ketidakadilan",
+      "Setia serta sangat melindungi keluarga dan saudara-saudaranya",
+      "Berpendirian kuat dan tidak mudah menyerah",
+      "Dalam pewayangan Bali, berkaitan erat dengan lakon Bhima Swarga"
     ],
-    "peran": "Salah satu tokoh utama Pandawa yang berperan penting dalam perjuangan melawan Kurawa.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Salah satu tokoh utama Pandawa yang menjadi pelindung dan pendukung utama saudara-saudaranya. Dalam tradisi pertunjukan wayang kulit Bali, Bima juga menjadi tokoh sentral dalam lakon Bhima Swarga yang mengajarkan nilai bakti kepada leluhur.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian silsilah Pandawa: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdikbud.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190"
   },
   "Delem": {
     "nama": "Delem",
     "kelompok": "Punakawan Kiri",
     "asal_kisah": "Pewayangan Bali",
-    "deskripsi": "Delem merupakan salah satu tokoh punakawan dalam pewayangan Bali yang berada di pihak antagonis. Ia dikenal memiliki sifat sombong, angkuh, suka merendahkan orang lain, dan sering menunjukkan perilaku yang bertentangan dengan kebajikan.",
+    "deskripsi": "Delem merupakan salah satu dari empat tokoh Panakawan yang khas dalam pewayangan Bali. Ia termasuk kelompok Panakawan kiwa atau kiri dan biasanya mendampingi tokoh-tokoh yang berseberangan dengan Pandawa dalam kisah Mahabharata atau dengan Rama dalam kisah Ramayana. Delem kerap dipasangkan dengan Sangut, yang dalam sejumlah sumber Bali diceritakan sebagai adiknya. Wataknya digambarkan sombong, kasar dalam perilaku maupun tutur kata, suka membanggakan diri, dan gemar merendahkan orang lain. Sifat tersebut menjadi sumber konflik sekaligus humor dalam pertunjukan. Bentuk wayangnya juga memiliki ciri visual yang khas, antara lain leher yang tampak membesar atau gondok. Melalui dialog dan tingkah lakunya, Delem dapat menjadi gambaran tentang kesombongan dan perilaku yang tidak mau menerima pandangan orang lain.",
     "karakteristik": [
-      "Memiliki sifat sombong dan angkuh",
-      "Suka merendahkan orang lain",
-      "Memiliki gaya bicara yang khas",
-      "Sering menghadirkan unsur humor dalam pertunjukan"
+      "Termasuk Panakawan kiwa atau kelompok kiri dalam pewayangan Bali",
+      "Umumnya mendampingi tokoh dari pihak yang berseberangan dengan Pandawa atau Rama",
+      "Sombong, suka membanggakan diri, dan merendahkan orang lain",
+      "Memiliki tutur kata dan perilaku yang kasar atau ceplas-ceplos",
+      "Memiliki ciri visual khas berupa leher yang digambarkan membesar"
     ],
-    "peran": "Punakawan yang mendampingi tokoh antagonis dalam cerita pewayangan Bali.",
-    "sumber": "Jurnal CORAK - Perubahan dan Perkembangan Panakawan dalam Pewayangan; Bali Post, Delem: Yes Man, Oke Bos"
+    "peran": "Menjadi Panakawan pendamping pihak antagonis dalam sejumlah lakon wayang Bali. Delem menghadirkan dialog, konflik, dan humor sekaligus memperlihatkan sifat angkuh yang sering dikritik melalui pertunjukan.",
+    "sumber": "I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdikbud.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190; Nurhadi Siswanto, 'Perubahan dan Perkembangan Panakawan dalam Pewayangan', CORAK (2018): https://journal.isi.ac.id/index.php/corak/article/download/2638/1055"
   },
   "Durga": {
     "nama": "Durga",
     "kelompok": "Dewi",
     "asal_kisah": "Tradisi Hindu dan pewayangan",
-    "deskripsi": "Dewi Durga merupakan sosok dewi dalam tradisi Hindu yang memiliki hubungan dengan kekuatan dan perlindungan. Dalam tradisi Hindu Bali, Durga juga memiliki keterkaitan dengan Bhatara Siwa dan dikenal dalam berbagai kisah serta bentuk pemujaan.",
+    "deskripsi": "Dewi Durga merupakan salah satu sosok dewi penting dalam tradisi Hindu yang berkaitan dengan kekuatan sakti, perlindungan, dan kemampuan menghadapi kekuatan yang mengganggu keseimbangan. Dalam banyak tradisi Hindu, Durga dipahami sebagai perwujudan daya ilahi feminin atau Shakti dan memiliki hubungan teologis dengan Siwa. Penggambarannya tidak selalu sama di setiap daerah: ada tradisi yang menonjolkan Durga sebagai pelindung yang gagah, sementara tradisi lain menekankan aspek dahsyat dan kekuatan yang berhubungan dengan perubahan. Dalam konteks Hindu Bali, pemujaan serta mitos Durga memiliki lapisan makna lokal dan berkaitan dengan hubungan antara kekuatan dewata, bhuta-bhuti, dan pelaksanaan ritual. Karena itu, tokoh Durga perlu dipahami dalam konteks kisah dan tradisi tempat ia ditampilkan, bukan hanya sebagai tokoh baik atau jahat.",
     "karakteristik": [
-      "Melambangkan kekuatan kedewataan",
-      "Berkaitan dengan perlindungan dan kekuatan",
-      "Memiliki berbagai bentuk penggambaran dalam tradisi Hindu"
+      "Melambangkan daya sakti atau kekuatan ilahi feminin",
+      "Memiliki hubungan teologis dengan Bhatara Siwa",
+      "Dihubungkan dengan perlindungan dan penanggulangan kekuatan yang mengganggu keseimbangan",
+      "Memiliki penggambaran yang beragam dalam tradisi Hindu",
+      "Dalam tradisi Bali, berkaitan dengan mitos, pemujaan, dan konteks ritual setempat"
     ],
-    "peran": "Sosok dewi yang memiliki kedudukan penting dalam kisah dan tradisi keagamaan Hindu.",
-    "sumber": "Kajian tradisi Siwa-Durga dalam pewayangan Bali; Kementerian Agama RI"
+    "peran": "Menjadi sosok dewi yang melambangkan kekuatan sakti dan memiliki kedudukan penting dalam mitologi serta tradisi keagamaan Hindu. Dalam tradisi Bali, kisah dan pemujaannya juga membantu menjelaskan hubungan antara dunia dewata, kekuatan alam, dan praktik ritual masyarakat.",
+    "sumber": "I Wayan Suwena, 'Makna Mitos Dewi Saraswati dan Mitos Dewi Durga: Suatu Analisis Struktural', Sunari Penjor: Journal of Anthropology, Universitas Udayana (2018): https://ojs.unud.ac.id/index.php/penjor/article/view/39502"
   },
   "Duryodana": {
     "nama": "Duryodana",
     "kelompok": "Kurawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Duryodana merupakan putra tertua Drestarastra dan Dewi Gandari serta pemimpin utama kelompok Kurawa. Ia dikenal sebagai tokoh yang menjadi lawan utama Pandawa dalam konflik perebutan kekuasaan di Kerajaan Hastinapura.",
+    "deskripsi": "Duryodana (Duryodhana) merupakan putra tertua Raja Drestarastra dan Dewi Gandari serta pemimpin utama seratus putra Kurawa dalam Mahabharata. Ia tumbuh sebagai sepupu sekaligus pesaing Pandawa dalam persoalan pewarisan takhta Hastinapura. Duryodana digambarkan ambisius, penuh kebanggaan diri, dan sulit menerima keberhasilan maupun kedudukan Pandawa. Ia juga memiliki keberanian, keteguhan, kemampuan dalam urusan pemerintahan, serta kecakapan sebagai seorang kesatria. Akan tetapi, sifat keras kepala dan kemarahannya membuatnya menolak berbagai jalan penyelesaian. Dengan dukungan Sengkuni, ia merancang permainan dadu yang menyebabkan Pandawa kehilangan hak dan kedudukannya. Bahkan ketika kekuatan Kurawa semakin melemah dalam perang, Duryodana tetap tidak bersedia menyerah. Tokoh ini memperlihatkan bagaimana keberanian dan keteguhan dapat berubah menjadi kehancuran ketika dikuasai ambisi dan tidak disertai kebijaksanaan.",
     "karakteristik": [
-      "Ambisius dalam mempertahankan kekuasaan",
-      "Memiliki persaingan dengan Pandawa",
-      "Dipengaruhi rasa iri dan permusuhan",
-      "Menjadi tokoh utama dari pihak Kurawa"
+      "Putra tertua Drestarastra dan Gandari serta pemimpin Kurawa",
+      "Ambisius dan sangat ingin mempertahankan takhta Hastinapura",
+      "Berani, teguh, dan memiliki kecakapan dalam politik serta pemerintahan",
+      "Sering dikuasai rasa iri, kemarahan, dan kebanggaan diri",
+      "Keras kepala dan sulit menerima penyelesaian yang mengharuskannya mengalah"
     ],
-    "peran": "Pemimpin Kurawa dan salah satu tokoh antagonis utama dalam kisah Mahabharata.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi pemimpin Kurawa dan lawan utama Pandawa dalam konflik perebutan takhta Hastinapura. Keputusannya mempertahankan permusuhan menjadi salah satu penyebab utama pecahnya perang Bharatayudha.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian The Mahabharata: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; Utkal University, materi kajian The Mahabharata: https://ddceutkal.ac.in/Syllabus/MA_history/paper-8-N.pdf"
   },
   "Krisna": {
     "nama": "Krisna",
     "kelompok": "Yadawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Krisna merupakan tokoh penting dalam Mahabharata yang dikenal sebagai sahabat dan penasihat Pandawa, khususnya Arjuna. Ia berperan sebagai kusir kereta Arjuna dalam perang Bharatayudha dan menyampaikan ajaran Bhagavad Gita.",
+    "deskripsi": "Krisna merupakan tokoh sentral dalam Mahabharata dan dalam banyak aliran Hindu dipuja sebagai awatara Wisnu, bahkan sebagai wujud Tuhan Yang Maha Esa. Ia berasal dari keluarga Yadawa dan memiliki hubungan erat dengan Pandawa, khususnya Arjuna. Sebelum perang Bharatayudha, Krisna berusaha menjadi penengah melalui upaya perdamaian, tetapi perselisihan tidak berhasil diselesaikan. Ketika perang akan dimulai, ia menjadi kusir kereta Arjuna dan membimbing sahabatnya yang dilanda keraguan. Percakapan mereka dirangkum dalam Bhagavad Gita, yang membahas dharma, tindakan tanpa keterikatan pada hasil, pengetahuan, pengendalian diri, dan bhakti. Karena itu, Krisna tidak hanya berperan sebagai penasihat politik atau pendamping Pandawa, tetapi juga sebagai guru spiritual yang menyampaikan ajaran penting dalam tradisi Hindu.",
     "karakteristik": [
-      "Bijaksana dan penuh pengetahuan",
-      "Memiliki kemampuan diplomasi",
-      "Menjadi penasihat Pandawa",
-      "Memiliki kedudukan spiritual dalam tradisi Hindu"
+      "Bijaksana dan memiliki pemahaman mendalam tentang dharma",
+      "Memiliki kemampuan diplomasi dan berusaha mencari penyelesaian damai",
+      "Menjadi sahabat, penasihat, dan pendamping Arjuna",
+      "Dalam tradisi Hindu, dipuja sebagai awatara Wisnu atau wujud ilahi",
+      "Menyampaikan ajaran spiritual yang dirangkum dalam Bhagavad Gita"
     ],
-    "peran": "Penasihat dan pendamping Pandawa serta tokoh penting dalam penyampaian ajaran Bhagavad Gita.",
-    "sumber": "Mahabharata dan Bhagavad Gita"
+    "peran": "Menjadi penasihat Pandawa dan kusir kereta Arjuna dalam perang Bharatayudha. Peran terpentingnya secara spiritual tampak ketika ia menyampaikan Bhagavad Gita, yang menjadi pedoman tentang kewajiban, kebijaksanaan, dan jalan spiritual.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian The Mahabharata dan Bhagavad Gita: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; Oxford Centre for Hindu Studies, Bhagavad-gita: The Oxford Centre for Hindu Studies Guide: https://ochs-ced.s3.amazonaws.com/bhagavad-gita.pdf"
   },
   "Kunti": {
     "nama": "Kunti",
     "kelompok": "Keluarga Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Dewi Kunti merupakan istri Pandu dan ibu dari Yudhistira, Bima, serta Arjuna. Ia dikenal sebagai sosok ibu yang memiliki keteguhan dan berperan penting dalam membesarkan serta mendampingi Pandawa.",
+    "deskripsi": "Dewi Kunti, yang juga dikenal sebagai Pritha, merupakan putri Raja Sura yang kemudian dibesarkan di keluarga Raja Kuntibhoja. Ia menjadi istri pertama Raja Pandu dan ibu dari Yudhistira, Bima, serta Arjuna. Dalam kisah Mahabharata, Kunti memperoleh mantra dari Rsi Durwasa yang memungkinkannya memanggil para dewa. Sebelum menikah dengan Pandu, ia pernah menguji mantra tersebut dan melahirkan Karna melalui Dewa Surya; peristiwa itu menjadi salah satu rahasia besar dalam perjalanan hidupnya. Setelah menikah, mantra tersebut digunakan untuk memperoleh tiga putra Pandu yang dikaitkan dengan Dharma, Bayu, dan Indra. Kunti juga membagikan mantra itu kepada Madri, sehingga Madri dapat memiliki Nakula dan Sadewa. Setelah Pandu dan Madri tiada, Kunti membesarkan kelima Pandawa sebagai satu keluarga. Perjalanannya memperlihatkan ketabahan seorang ibu yang harus menghadapi rahasia, kehilangan, pengasingan, dan konflik keluarga.",
     "karakteristik": [
-      "Penuh kasih sayang kepada anak-anaknya",
-      "Memiliki keteguhan hati",
-      "Bijaksana dalam menghadapi kesulitan",
-      "Menjadi sosok ibu bagi keluarga Pandawa"
+      "Dikenal juga dengan nama Pritha dan dibesarkan oleh Raja Kuntibhoja",
+      "Istri pertama Raja Pandu dan ibu Yudhistira, Bima, serta Arjuna",
+      "Menerima mantra dari Rsi Durwasa untuk memanggil para dewa",
+      "Dalam kisah sebelum pernikahannya dengan Pandu, menjadi ibu Karna melalui Dewa Surya",
+      "Membagikan mantra kepada Madri dan kemudian membesarkan kelima Pandawa",
+      "Tabah dalam menghadapi rahasia keluarga, kehilangan, dan masa pengasingan"
     ],
-    "peran": "Ibu dari tiga tokoh Pandawa dan sosok penting dalam perjalanan keluarga Pandawa.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi ibu dan salah satu penopang utama keluarga Pandawa. Kunti berperan penting dalam silsilah kelahiran Pandawa, pengasuhan Nakula dan Sadewa setelah Madri tiada, serta perjalanan keluarga Pandawa menghadapi perebutan kekuasaan.",
+    "sumber": "Mahabharata, Adi Parva, Section CXI, terjemahan Kisari Mohan Ganguli: https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4104.html; University of North Georgia Press, Compact Anthology of World Literature, silsilah Mahabharata: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf"
   },
   "Madri": {
     "nama": "Madri",
     "kelompok": "Keluarga Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Dewi Madri merupakan istri kedua Pandu dan ibu dari Nakula serta Sadewa. Ia merupakan bagian penting dalam silsilah keluarga Pandawa dan kisah kehidupan Raja Pandu.",
+    "deskripsi": "Dewi Madri merupakan putri dari kerajaan Madra dan istri kedua Raja Pandu. Ia adalah ibu dari Nakula dan Sadewa, dua putra kembar yang dalam Mahabharata dikaitkan dengan dewa kembar Aswin. Kelahiran kedua putranya terjadi setelah Kunti membagikan mantra pemanggil dewa kepada Madri. Dalam sejumlah penceritaan epos, Madri digambarkan memiliki hubungan keluarga yang penting dengan Kunti, meskipun keduanya berada dalam kedudukan sebagai istri dari suami yang sama. Setelah Pandu meninggal, Madri juga wafat dan menitipkan kedua putranya kepada Kunti. Peristiwa tersebut membuat Kunti kemudian membesarkan kelima Pandawa bersama-sama. Dengan demikian, Madri memiliki peran penting dalam silsilah Pandawa dan asal-usul saudara kembar Nakula-Sadewa.",
     "karakteristik": [
-      "Istri kedua Raja Pandu",
-      "Ibu dari Nakula dan Sadewa",
-      "Bagian dari keluarga Pandawa",
-      "Memiliki kedudukan penting dalam kisah kelahiran Pandawa"
+      "Istri kedua Raja Pandu dan berasal dari kerajaan Madra",
+      "Ibu dari saudara kembar Nakula dan Sadewa",
+      "Memiliki hubungan keluarga dengan Kunti dalam kehidupan rumah tangga Pandu",
+      "Kelahiran putranya dikaitkan dengan dewa kembar Aswin",
+      "Memiliki peran penting dalam kelanjutan garis keluarga Pandawa"
     ],
-    "peran": "Ibu dari saudara kembar Nakula dan Sadewa dalam kisah Mahabharata.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi ibu Nakula dan Sadewa serta tokoh penting dalam kisah kelahiran lima Pandawa. Setelah Madri tiada, kedua putranya diasuh oleh Kunti dan tumbuh bersama tiga saudara mereka.",
+    "sumber": "I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdikbud.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190; Mahabharata, Adi Parva, Section CXXIV: https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4117.html"
   },
   "Merdah": {
     "nama": "Merdah",
     "kelompok": "Punakawan Kanan",
     "asal_kisah": "Pewayangan Bali",
-    "deskripsi": "Merdah merupakan tokoh punakawan dalam pewayangan Bali yang dikenal sebagai putra Tualen. Ia berada di pihak Pandawa dan sering digambarkan sebagai sosok yang berani, setia, serta memiliki pembawaan yang tangkas.",
+    "deskripsi": "Merdah, yang juga disebut Wredah dan dalam sejumlah versi wayang kulit Buleleng dikenal dengan nama Wana, merupakan salah satu tokoh Panakawan dalam pewayangan Bali. Ia dikisahkan sebagai putra Tualen dan termasuk kelompok Panakawan tengen atau kanan yang mendampingi pihak Pandawa dalam Mahabharata maupun pihak Rama dalam Ramayana. Merdah memiliki karakter yang berani, setia, tangkas, dan kuat meskipun bentuk wayangnya digambarkan lebih kecil daripada Tualen. Dalam pertunjukan, ia hadir sebagai pendamping yang aktif dan dapat menyampaikan tanggapan secara lugas. Kehadirannya bersama Tualen membuat dialog menjadi lebih hidup, membantu menjelaskan jalannya cerita, serta menghadirkan humor tanpa melepaskan fungsi sebagai pengiring tokoh utama.",
     "karakteristik": [
-      "Berani dan tangkas",
-      "Setia kepada pihak yang didampinginya",
-      "Dikenal memiliki pembawaan jenaka",
-      "Memiliki hubungan keluarga dengan Tualen"
+      "Merupakan putra Tualen dalam tradisi pewayangan Bali",
+      "Termasuk Panakawan tengen atau kelompok kanan",
+      "Biasanya mendampingi pihak Pandawa atau Rama",
+      "Berani, setia, tangkas, dan kuat",
+      "Memiliki pembawaan yang aktif serta dapat menghadirkan humor dalam dialog"
     ],
-    "peran": "Punakawan yang mendampingi para kesatria dari pihak Pandawa.",
-    "sumber": "Jurnal Pendidikan Seni Rupa Undiksha; Jurnal CORAK - Perubahan dan Perkembangan Panakawan dalam Pewayangan"
+    "peran": "Menjadi pendamping para kesatria dari pihak Pandawa atau Rama. Bersama Tualen, Merdah membantu menghidupkan dialog, memberi tanggapan terhadap peristiwa dalam lakon, dan menjembatani cerita dengan penonton.",
+    "sumber": "I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdikbud.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190; Nurhadi Siswanto, 'Perubahan dan Perkembangan Panakawan dalam Pewayangan', CORAK (2018): https://journal.isi.ac.id/index.php/corak/article/download/2638/1055"
   },
   "Nakula-Sadewa": {
     "nama": "Nakula-Sadewa",
     "kelompok": "Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Nakula dan Sadewa merupakan saudara kembar Pandawa, putra Raja Pandu dan Dewi Madri. Nakula dikenal memiliki kemampuan dalam merawat kuda, sedangkan Sadewa dikenal memiliki pengetahuan dan kebijaksanaan. Keduanya merupakan bagian penting dari lima bersaudara Pandawa.",
+    "deskripsi": "Nakula dan Sadewa adalah saudara kembar yang menjadi anggota keempat dan kelima Pandawa. Keduanya merupakan putra Raja Pandu dan Dewi Madri, dan dalam Mahabharata kelahiran mereka dikaitkan dengan dewa kembar Aswin. Setelah Pandu dan Madri tiada, keduanya dibesarkan oleh Kunti bersama Yudhistira, Bima, dan Arjuna. Walaupun sering tampil sebagai satu pasangan dalam cerita, masing-masing memiliki ciri tersendiri. Nakula dikenal tampan dan memiliki kecakapan dalam merawat serta menangani kuda. Sadewa sering dikaitkan dengan kecerdasan, pengetahuan, dan kemampuan mengurus ternak. Keduanya digambarkan setia kepada saudara-saudara mereka dan turut mendukung Pandawa dalam masa pengasingan maupun konflik dengan Kurawa. Tokoh kembar ini memperlihatkan bahwa kekuatan Pandawa tidak hanya berasal dari tokoh yang paling menonjol, tetapi juga dari kontribusi masing-masing anggota keluarga.",
     "karakteristik": [
-      "Merupakan saudara kembar",
-      "Memiliki hubungan keluarga yang erat",
-      "Nakula dikenal memiliki kemampuan merawat kuda",
-      "Sadewa dikenal memiliki pengetahuan dan kebijaksanaan"
+      "Merupakan saudara kembar dan putra Pandu serta Madri",
+      "Kelahirannya dikaitkan dengan dewa kembar Aswin",
+      "Nakula dikenal memiliki ketampanan dan kecakapan dalam merawat kuda",
+      "Sadewa dikenal cerdas, berpengetahuan, dan dalam kisah tertentu berkaitan dengan pemeliharaan ternak",
+      "Setia kepada saudara-saudaranya dan menjadi bagian penting dari Pandawa"
     ],
-    "peran": "Dua anggota Pandawa yang berperan dalam perjalanan dan perjuangan keluarga Pandawa.",
-    "sumber": "Kementerian Pendidikan dan Kebudayaan - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi dua anggota Pandawa yang mendukung perjuangan keluarga dalam kisah Mahabharata. Mereka melengkapi peran tiga kakak mereka dan menunjukkan pentingnya persatuan, kesetiaan, serta kerja sama di antara lima bersaudara.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, silsilah Pandawa: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; Douglas Frame, 'Evidence for the Meaning of the Indo-European Root *nes-', Center for Hellenic Studies, Harvard University: https://www-current.chs.harvard.edu/douglas-frame-the-myth-of-return-in-early-greek-epic-6-evidence-for-the-meaning-of-the-indo-european-root-nes/; Mahabharata, Book 4, Section III, terjemahan Kisari Mohan Ganguli: https://www.gutenberg.org/cache/epub/15475/pg15475-images.html"
   },
   "Sangut": {
     "nama": "Sangut",
     "kelompok": "Punakawan Kiri",
     "asal_kisah": "Pewayangan Bali",
-    "deskripsi": "Sangut merupakan tokoh punakawan dalam pewayangan Bali yang berada di pihak antagonis dan sering tampil bersama Delem. Ia digambarkan memiliki sifat dan pandangan yang berbeda dari Delem serta terkadang menunjukkan sikap penuh pertimbangan dan rasa iba.",
+    "deskripsi": "Sangut merupakan salah satu tokoh Panakawan kiwa atau kelompok kiri dalam pewayangan Bali. Dalam sejumlah sumber pedalangan Bali, ia dikisahkan sebagai adik Delem dan kerap tampil bersama tokoh tersebut ketika mendampingi pihak yang berseberangan dengan Pandawa atau Rama. Walaupun berada dalam kelompok yang sama dengan Delem, watak Sangut tidak sepenuhnya serupa. Ia dikenal banyak berbicara, sering memberikan nasihat atau tanggapan kepada Delem, dan memiliki sisi welas asih ketika menyaksikan seseorang diperlakukan tidak adil. Perbedaan watak ini membuat pasangan Delem-Sangut tidak hanya berfungsi sebagai pengiring tokoh antagonis, tetapi juga menghadirkan percakapan yang dapat menyindir kesombongan, mempertanyakan tindakan, dan mengundang penonton untuk berpikir.",
     "karakteristik": [
-      "Memiliki pembawaan yang khas dan jenaka",
-      "Sering tampil bersama Delem",
-      "Dikenal memiliki banyak tutur dan nasihat",
-      "Memiliki sisi welas asih dalam beberapa penggambaran"
+      "Termasuk Panakawan kiwa atau kelompok kiri dalam pewayangan Bali",
+      "Dalam sejumlah versi diceritakan sebagai adik Delem",
+      "Sering tampil berpasangan dengan Delem",
+      "Memiliki banyak tutur dan kerap memberi nasihat atau tanggapan",
+      "Memiliki sisi welas asih serta kepekaan terhadap ketidakadilan"
     ],
-    "peran": "Punakawan yang mendampingi tokoh antagonis dalam pertunjukan wayang Bali.",
-    "sumber": "Jurnal Pendidikan Seni Rupa Undiksha; Jurnal CORAK - Perubahan dan Perkembangan Panakawan dalam Pewayangan"
+    "peran": "Menjadi pendamping pihak kiri bersama Delem dalam pertunjukan wayang Bali. Melalui dialog, nasihat, dan sikap welas asihnya, Sangut menghadirkan keseimbangan karakter sekaligus ruang untuk menyampaikan kritik sosial dan humor.",
+    "sumber": "I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdiktisaintek.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190; Nurhadi Siswanto, 'Perubahan dan Perkembangan Panakawan dalam Pewayangan', CORAK (2018): https://journal.isi.ac.id/index.php/corak/article/download/2638/1055"
   },
   "Sengkuni": {
     "nama": "Sengkuni",
     "kelompok": "Kurawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Sengkuni merupakan paman para Kurawa dan saudara Dewi Gandari. Ia dikenal sebagai tokoh yang licik dan pandai menghasut. Salah satu perannya adalah memengaruhi Duryodana serta terlibat dalam permainan dadu yang menyebabkan Pandawa kehilangan kerajaan.",
+    "deskripsi": "Sengkuni, yang dalam sumber Sanskerta dan terjemahan bahasa Inggris sering ditulis Shakuni, merupakan saudara Dewi Gandari sekaligus paman dari para Kurawa. Ia berasal dari keluarga kerajaan Gandhara dan memiliki kedekatan dengan Duryodana. Dalam Mahabharata, Sengkuni dikenal pandai menyusun siasat dan memanfaatkan kelemahan lawan. Perannya yang paling menentukan tampak dalam permainan dadu yang mempertemukan Yudhistira dengan pihak Kurawa. Dengan kecakapannya dalam permainan tersebut dan dukungannya terhadap rencana Duryodana, Sengkuni membantu membuat Pandawa kehilangan harta, kedudukan, serta hak mereka atas kerajaan. Tokoh ini sering dipandang sebagai lambang kelicikan politik, manipulasi, dan hasutan. Namun, dalam memahami karakternya, penting untuk membedakan cerita pokok Mahabharata dari berbagai pengembangan lokal yang dapat memberi rincian latar belakang berbeda.",
     "karakteristik": [
-      "Licik dan penuh tipu daya",
-      "Pandai menghasut",
-      "Memiliki kemampuan menyusun siasat",
-      "Sering memicu perselisihan antara Pandawa dan Kurawa"
+      "Saudara Dewi Gandari dan paman para Kurawa",
+      "Memiliki kecakapan dalam menyusun siasat dan memengaruhi keputusan",
+      "Dikenal licik serta memanfaatkan kelemahan pihak lawan",
+      "Berperan besar dalam peristiwa permainan dadu yang merugikan Pandawa",
+      "Sering menjadi penghasut dan penasihat Duryodana"
     ],
-    "peran": "Penasihat dan penghasut dari pihak Kurawa dalam konflik melawan Pandawa.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti; Kompas - Sengkuni dan Politik Adu Domba"
+    "peran": "Menjadi penasihat dan sekutu Duryodana dari pihak Kurawa. Keterlibatannya dalam permainan dadu menjadi pemicu penting pengasingan Pandawa dan memperdalam konflik yang akhirnya berujung pada Bharatayudha.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian 'The Dice Game and the Humiliation of Draupadi': https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf; Mahabharata, Sabha Parva, terjemahan Kisari Mohan Ganguli: https://www.gutenberg.org/cache/epub/15474/pg15474-images.html"
   },
   "Tualen": {
     "nama": "Tualen",
     "kelompok": "Punakawan Kanan",
     "asal_kisah": "Pewayangan Bali",
-    "deskripsi": "Tualen atau Malen merupakan tokoh punakawan dalam pewayangan Bali yang dikenal sebagai pendamping para kesatria dari pihak Pandawa. Ia digambarkan sebagai sosok tua yang bijaksana, memiliki hati mulia, serta sering menyampaikan nasihat dan petuah dalam pertunjukan.",
+    "deskripsi": "Tualen, yang juga dikenal sebagai Malen, merupakan salah satu tokoh Panakawan paling penting dalam pewayangan Bali. Ia termasuk kelompok Panakawan tengen atau kanan dan lazim mendampingi kesatria dari pihak Pandawa dalam Mahabharata maupun pihak Rama dalam Ramayana. Penampilannya sering digambarkan sebagai sosok tua dengan kulit gelap dan bentuk tubuh khas, tetapi gambaran lahiriah tersebut berlawanan dengan sifatnya yang mulia, santun, bijaksana, dan penuh welas asih. Tualen kerap menyampaikan petuah, mengingatkan tokoh yang didampinginya, serta membantu menjelaskan peristiwa kepada penonton. Dalam pertunjukan, ia dapat berfungsi sebagai penasihat, penerjemah, penghubung antara cerita dan penonton, bahkan pada lakon tertentu menjadi tokoh yang sangat menonjol. Ia juga dikenal sebagai ayah Merdah.",
     "karakteristik": [
-      "Bijaksana dan penuh welas asih",
-      "Setia kepada tokoh yang didampinginya",
-      "Sering memberikan nasihat kebajikan",
-      "Memiliki pembawaan jenaka"
+      "Dikenal pula dengan nama Malen",
+      "Termasuk Panakawan tengen atau kelompok kanan",
+      "Biasanya mendampingi kesatria dari pihak Pandawa atau Rama",
+      "Bijaksana, santun, setia, dan memiliki welas asih",
+      "Sering memberi nasihat serta membantu menjelaskan cerita kepada penonton",
+      "Dikisahkan sebagai ayah Merdah"
     ],
-    "peran": "Punakawan yang menjadi pendamping dan penasihat para kesatria dalam pewayangan Bali.",
-    "sumber": "Institut Seni Indonesia Denpasar - Punakawan Tualen: Asal Usul dan Peranannya dalam Pewayangan"
+    "peran": "Menjadi pendamping, penasihat, dan pengasuh para kesatria dalam pewayangan Bali. Tualen membantu membangun dialog, menyampaikan nilai kebajikan, dan menghubungkan pesan lakon dengan kehidupan penonton.",
+    "sumber": "I Wayan Sugita dan I Gede Tilem Pastika, 'Bentuk Pertunjukan Wayang Kulit Bali Lakon Bhima Swarga dalam Upacara Pitra Yadnya', Kamaya: Jurnal Ilmu Agama (2022): https://download.garuda.kemdikbud.go.id/article.php?article=2429435&title=Bentuk+Pertunjukan+Wayang+Kulit+Bali+Lakon+Bhima+Swarga+dalam+Upacara+Pitra+Yadnya&val=12190; Institut Seni Indonesia Denpasar, 'Punakawan Tualen: Asal Usul dan Peranannya dalam Pewayangan': https://blog.isi-dps.ac.id/punakawan-tualen-asal-usul-dan-peranannya-dalam-pewayangan/; Nurhadi Siswanto, 'Perubahan dan Perkembangan Panakawan dalam Pewayangan', CORAK (2018): https://journal.isi.ac.id/index.php/corak/article/download/2638/1055"
   },
   "Yudhistira": {
     "nama": "Yudhistira",
     "kelompok": "Pandawa",
     "asal_kisah": "Mahabharata",
-    "deskripsi": "Yudhistira merupakan putra tertua Pandu dan Dewi Kunti serta pemimpin tertua di antara lima Pandawa. Ia dikenal sebagai sosok yang menjunjung tinggi dharma, kejujuran, keadilan, dan kebijaksanaan.",
+    "deskripsi": "Yudhistira merupakan putra tertua Raja Pandu dan Dewi Kunti serta pemimpin tertua di antara lima Pandawa. Dalam silsilah Mahabharata, kelahirannya dikaitkan dengan Dharma, dewa yang melambangkan kebenaran dan keadilan. Karena itu, ia kerap dikenal sebagai sosok yang menjunjung dharma, jujur, sabar, dan berhati-hati dalam mengambil keputusan. Yudhistira memiliki tanggung jawab besar sebagai calon penerus takhta Hastinapura dan berusaha menjaga hubungan keluarga serta menghormati para tetua. Akan tetapi, kisahnya juga memperlihatkan kelemahan manusia: ia menerima undangan permainan dadu dan akhirnya kehilangan kerajaan serta membawa saudara-saudaranya ke masa pengasingan. Perpaduan antara cita-cita moral, tanggung jawab sebagai pemimpin, dan kesalahan pribadi menjadikan Yudhistira tokoh yang kompleks dalam Mahabharata.",
     "karakteristik": [
-      "Bijaksana dan adil",
-      "Menjunjung tinggi dharma",
-      "Jujur dan sabar",
-      "Mengutamakan kebenaran"
+      "Putra tertua Pandu dan Kunti serta pemimpin tertua Pandawa",
+      "Kelahirannya dikaitkan dengan Dharma, lambang kebenaran dan keadilan",
+      "Menjunjung kejujuran, kesabaran, dan tanggung jawab",
+      "Berusaha menghormati guru, tetua, serta aturan moral",
+      "Memiliki kelemahan manusiawi yang terlihat dalam peristiwa permainan dadu"
     ],
-    "peran": "Pemimpin Pandawa yang menjadi simbol keadilan dan penegakan dharma dalam kisah Mahabharata.",
-    "sumber": "Kementerian Agama RI - Pendidikan Agama Hindu dan Budi Pekerti"
+    "peran": "Menjadi pemimpin Pandawa dan tokoh utama dalam persoalan pewarisan takhta Hastinapura. Keputusan serta prinsip moralnya berpengaruh besar terhadap rangkaian peristiwa dari permainan dadu, pengasingan Pandawa, hingga perang Bharatayudha.",
+    "sumber": "University of North Georgia Press, Compact Anthology of World Literature, bagian silsilah dan kisah permainan dadu dalam The Mahabharata: https://ung.edu/university-press/_uploads/files/Compact%20Anthology%20of%20World%20Literature-Part%201.pdf"
   }
 }
