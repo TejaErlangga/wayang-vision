@@ -17,7 +17,7 @@ CSS_PATH = BASE_DIR / "style.css"
 CONFIDENCE_THRESHOLD = 0.25
 
 st.set_page_config(
-    page_title="WAYANG VISION",
+    page_title="WAYANG PARWA VISION",
     page_icon="🏛️",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -114,8 +114,8 @@ with st.sidebar:
         """
         <div class="sidebar-brand">
             <div class="sidebar-kicker">DIGITAL HERITAGE</div>
-            <div class="sidebar-title">WAYANG VISION</div>
-            <div class="sidebar-subtitle">Balinese Wayang Recognition System</div>
+            <div class="sidebar-title">WAYANG PARWA VISION</div>
+            <div class="sidebar-subtitle">Balinese Wayang Parwa Recognition System</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -132,7 +132,7 @@ with st.sidebar:
         <div class="sidebar-footer">
             <div class="sidebar-footer-title">WAYANG VISION</div>
             <div class="sidebar-footer-desc">
-                Pengenalan karakter wayang berbasis YOLO26n
+                Pengenalan karakter wayang parwa (mahabarata) berbasis YOLO26n
             </div>
         </div>
         """,
@@ -144,9 +144,9 @@ with st.sidebar:
 st.markdown(
     '<div class="hero">'
     '<div class="hero-kicker">Warisan Budaya · Teknologi Digital</div>'
-    '<h1 class="hero-title">Mengenal Tokoh Wayang Bali</h1>'
+    '<h1 class="hero-title">Mengenal Tokoh Wayang Parwa Bali</h1>'
     '<div class="hero-desc">'
-    'Eksplorasi karakter wayang melalui teknologi deteksi citra. '
+    'Eksplorasi karakter wayang parwa (mahabarata) melalui teknologi deteksi citra. '
     'Unggah gambar untuk mengenali tokoh dan mempelajari informasi '
     'mengenai karakter yang ditemukan.'
     '</div></div>',
@@ -329,7 +329,7 @@ else:
 
 # FOOTER
 st.markdown(
-    '<div class="footer">WAYANG VISION <span>·</span> '
+    '<div class="footer">WAYANG PARWA VISION <span>·</span> '
     'Preserving Culture Through Technology</div>',
     unsafe_allow_html=True,
 )
